@@ -1,0 +1,6 @@
+.env
+.env.*
+
+!.env.example
+radar-backend/.idea/.gitignore
+radar-backend/radarsaude/src/main/resources/application.properties
