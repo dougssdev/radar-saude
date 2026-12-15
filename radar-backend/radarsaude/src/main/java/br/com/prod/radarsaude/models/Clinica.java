@@ -33,6 +33,10 @@ public class Clinica {
     private String descricao;
     private String emailContato;
     private String telefone;
+
+    @Enumerated(EnumType.STRING)
     private StatusCadastro statusCadastro;
+
+    @Enumerated(EnumType.STRING)
     private StatusAtivo statusAtivo;
 }

@@ -29,6 +29,8 @@ public class Profissional {
     private String numeroRegistro;
     private String UFRegistro;
     private String descricao;
+
+    @Enumerated(EnumType.STRING)
     private StatusAtivo ativo;
 
 

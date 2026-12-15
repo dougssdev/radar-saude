@@ -24,6 +24,7 @@ public class ConfiguracaoAgenda {
 
     private ModoConfirmacao confirmacao;
 
+    @Enumerated(EnumType.STRING)
     private AntecedenciaCancelamento antecedenciaCancelamento;
 
     private int intervaloAgendamento;

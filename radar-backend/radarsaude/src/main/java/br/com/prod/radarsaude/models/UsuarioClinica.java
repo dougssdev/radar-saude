@@ -1,5 +1,6 @@
 package br.com.prod.radarsaude.models;
 
+import br.com.prod.radarsaude.models.enums.PapelClinica;
 import br.com.prod.radarsaude.models.enums.StatusAtivo;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
@@ -31,7 +32,10 @@ public class UsuarioClinica {
 
     private String cargoClinica;
 
+    @Enumerated(EnumType.STRING)
     private StatusAtivo statusAtivo;
 
+    @Enumerated(EnumType.STRING)
+    private PapelClinica papelClinica;
 
 }

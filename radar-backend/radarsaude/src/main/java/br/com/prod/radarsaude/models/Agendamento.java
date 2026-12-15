@@ -33,6 +33,8 @@ public class Agendamento {
 
     private LocalTime inicio;
     private LocalTime fim;
+
+    @Enumerated(EnumType.STRING)
     private StatusAgendamento status;
     private LocalDateTime criadoEm;
     private String motivoCancelamento;

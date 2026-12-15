@@ -1,5 +1,6 @@
 package br.com.prod.radarsaude.models;
 
+import br.com.prod.radarsaude.models.enums.PapelUsuario;
 import br.com.prod.radarsaude.models.enums.StatusAtivo;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
@@ -41,5 +42,9 @@ public class Usuario {
     @Enumerated(EnumType.STRING)
     private StatusAtivo ativo;
 
+    @Enumerated(EnumType.STRING)
+    private PapelUsuario role;
+
     private LocalDateTime criadoEm;
+
 }

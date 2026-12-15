@@ -25,5 +25,7 @@ public class Especialidade {
 
     private String nome;
     private String descricao;
+
+    @Enumerated(EnumType.STRING)
     private StatusAtivo ativo;
 }

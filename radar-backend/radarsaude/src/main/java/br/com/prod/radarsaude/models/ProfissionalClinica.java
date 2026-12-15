@@ -42,6 +42,7 @@ public class ProfissionalClinica {
     @JoinColumn(name = "agendamento_id")
     private Agendamento agendamento;
 
+    @Enumerated(EnumType.STRING)
     private StatusAtivo ativa;
 
     private LocalDate dataInicio;
