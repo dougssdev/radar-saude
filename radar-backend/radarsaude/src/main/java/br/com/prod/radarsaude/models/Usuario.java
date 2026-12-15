@@ -1,5 +1,6 @@
 package br.com.prod.radarsaude.models;
 
+import br.com.prod.radarsaude.dto.usuarios.UsuarioRequestDTO;
 import br.com.prod.radarsaude.models.enums.PapelUsuario;
 import br.com.prod.radarsaude.models.enums.StatusAtivo;
 import jakarta.persistence.*;
@@ -36,6 +37,7 @@ public class Usuario {
 
     private String nome;
     private String email;
+    private String senha;
     private String senhaHash;
     private String telefone;
 
@@ -47,4 +49,10 @@ public class Usuario {
 
     private LocalDateTime criadoEm;
 
+    public Usuario(UsuarioRequestDTO dados) {
+        this.nome = dados.nome();
+        this.email = dados.email();
+        this.senha = dados.senha();
+        this.telefone = dados.telefone();
+    }
 }
