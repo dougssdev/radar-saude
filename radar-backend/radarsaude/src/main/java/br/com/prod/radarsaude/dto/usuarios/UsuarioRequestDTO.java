@@ -10,7 +10,7 @@ public record UsuarioRequestDTO(
         @Email
         String email,
         @NotBlank
-        String senhaHash,
+        String senha,
         @NotBlank
         String telefone
 ) {
