@@ -1,6 +1,7 @@
 spring.application.name=radar-saude
 
 spring.datasource.url={MYSQL_DATABASE_URL}
+api.security.token.secret={YOUR_SECURITY_TOKEN}
 
 spring.datasource.username={MYSQL_USER}
 spring.datasource.password={MYSQL_PASSWORD}
